@@ -25,6 +25,7 @@
 #define SB_ROOT 2
 #define SB_NBLOCKS 4
 #define SB_BITMAP 8
+#define BITMAP_BYTES (MAX_BLOCKS / 8)
 
 // Inode
 #define INODE_NAME 4
