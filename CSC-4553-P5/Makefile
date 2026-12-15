@@ -21,10 +21,16 @@ diskTest: diskTest.o libDisk.o
 diskTest.o: diskTest.c libDisk.h tinyFS.h
 	$(CC) $(CFLAGS) -c -o $@ $<
 
+tfsTest: tfsTest.o libTinyFS.o libDisk.o
+	$(CC) $(CFLAGS) -o $@ tfsTest.o libTinyFS.o libDisk.o
+
+tfsTest.o: tfsTest.c libTinyFS.h tinyFS.h 
+	$(CC) $(CFLAGS) -c -o $@ $<
+
 clean:
-	rm -f *.o $(PROG) diskTest
+	rm -f *.o $(PROG) diskTest tfsTest
 
 cleandisks:
-	rm -f *.dsk
+	rm -f *.dsk tinyFSDisk
 
 .PHONY: all clean

@@ -2,7 +2,7 @@
 #define LIBTINYFS_H
 #include "tinyFS.h"
 
-#define MAGIC 0x44
+#define MAGIC_NUMBER 0x44
 #define SUPERBLOCK 0
 #define MAX_NAME 10
 #define ROOT_INODE 1
